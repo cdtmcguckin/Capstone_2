@@ -3,17 +3,26 @@ A marketing manager for EmporiUm has asked me to compare sales in the two territ
 
 This project analyzes sample sales data for both Oregon and Maryland sales at EmporiUm. By using Python, I can identify each territory managers and stores, tracks monthly in-store revenue, ranks store performance, finds top rewards customers, breaks down transactions and revenue by product category, and ends with a recommendation on where to focus marketing in the next quarter.
 
-| Territory Manager | State 
-|---|---|---|---|
-| Jim Heck | Colorado 
-| Shruti Reddy | Maryland 
+## About the Data
+
+Store sales data from January 2022 to December 2025. This project looks at two sales territories:
+
+- **Jim Heck:** Colorado (18 stores)
+- **Shruti Reddy:** Maryland (9 stores)
 
 ## Files
 
-| File | Rows | Delimiter | Description |
-|---|---|---|---|
-| `StoreSales.csv` | 335,129 | comma | One row per transaction (all 111 stores) |
-| `StoreDetail.csv` | 111 | comma | One row per store, with location, state, territory manager, region and region director |
-| `Products.csv` | 669 | comma | One row per product, with its category and subcategory |
-| `ProductCategories.csv` | 52 | comma | Category and subcategory lookup (6 categories) |
-| `customer_list.csv` | 521 | pipe (`\|`) | Rewards program customers |
+| File | What it contains |
+|---|---|
+| `StoreSales.csv` | Every sale: date, store, rewards ID, product and amount |
+| `StoreDetail.csv` | Store location, state, territory manager and region |
+| `Products.csv` | Product names and their category |
+| `ProductCategories.csv` | Category and subcategory names |
+| `customer_list.csv` | Rewards program customers (names, emails, signup dates) |
+
+## How the Files Connect
+
+- `StoreSales` and `StoreDetail` share **Store ID**
+- `StoreSales` and `Products` share **Prod Num**
+- `Products` and `ProductCategories` share **CategoryID**
+- `StoreSales` (**RewardsID**) and `customer_list` (**cust_id**) match rewards customers to their sales
