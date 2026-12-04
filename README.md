@@ -26,3 +26,5 @@ Store sales data from January 2022 to December 2025. This project looks at two s
 - `StoreSales` and `Products` share **Prod Num**
 - `Products` and `ProductCategories` share **CategoryID**
 - `StoreSales` (**RewardsID**) and `customer_list` (**cust_id**) match rewards customers to their sales
+
+https://1drv.ms/v/c/f8a88935d60f83bd/IQADAkMBfbPcS4l_dt7YT-t-AQcee3eCUjiw2REqXPwfv2U?e=9f3xoe
