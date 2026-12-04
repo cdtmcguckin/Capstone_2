@@ -3,12 +3,10 @@ A marketing manager for EmporiUm has asked me to compare sales in the two territ
 
 This project analyzes sample sales data for both Oregon and Maryland sales at EmporiUm. By using Python, I can identify each territory managers and stores, tracks monthly in-store revenue, ranks store performance, finds top rewards customers, breaks down transactions and revenue by product category, and ends with a recommendation on where to focus marketing in the next quarter.
 
-| Territory Manager | State | Region | Stores |
+| Territory Manager | State 
 |---|---|---|---|
-| Jim Heck | Colorado | West | 18 (IDs 701-718) |
-| Shruti Reddy | Maryland | Northeast | 9 (IDs 731-739) |
-
-For these two states the data has **135,964 transactions** and **$17.86M in revenue**.
+| Jim Heck | Colorado 
+| Shruti Reddy | Maryland 
 
 ## Files
 
